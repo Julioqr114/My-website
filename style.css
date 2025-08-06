@@ -1,0 +1,127 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* Fondo abstracto con tonos verdes */
+body {
+  min-height: 100vh;
+  background: radial-gradient(circle at 25% 35%, #81fbb8 0%, transparent 50%),
+              radial-gradient(circle at 75% 25%, #28c76f 0%, transparent 50%),
+              radial-gradient(circle at 50% 85%, #1f4037 0%, transparent 50%),
+              #0b2e13; /* verde oscuro base */
+  background-attachment: fixed;
+  color: #eafff1;
+  line-height: 1.7;
+}
+
+/* Contenedor principal */
+.container {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 25px;
+  max-width: 1200px;
+  margin: 50px auto;
+  padding: 25px;
+}
+
+/* Contenido principal */
+main {
+  background: rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(12px);
+  padding: 30px;
+  border-radius: 20px;
+  box-shadow: 0 0 40px rgba(129, 251, 184, 0.1);
+  animation: fadeIn 1.5s ease;
+}
+
+/* Títulos */
+h1 {
+  font-size: 2.8rem;
+  text-align: center;
+  margin-bottom: 25px;
+  color: #9cffcb;
+  text-shadow: 0 0 10px #28c76f;
+}
+
+h2 {
+  font-size: 1.8rem;
+  color: #baffd0;
+  margin-bottom: 15px;
+}
+
+/* Párrafos */
+p {
+  margin-bottom: 20px;
+  font-size: 1.05rem;
+  color: #ecfff6;
+  text-align: justify;
+}
+
+/* Imágenes con efecto abstracto */
+img {
+  width: 100%;
+  border-radius: 15px;
+  margin: 20px 0;
+  box-shadow: 0 0 20px rgba(40, 199, 111, 0.3);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+img:hover {
+  transform: scale(1.08) rotate(1deg);
+  box-shadow: 0 0 30px rgba(129, 251, 184, 0.6);
+}
+
+/* Barra lateral */
+aside {
+  background: rgba(255, 255, 255, 0.07);
+  backdrop-filter: blur(10px);
+  padding: 25px;
+  border-radius: 20px;
+  box-shadow: 0 0 25px rgba(40, 199, 111, 0.15);
+  animation: fadeIn 2s ease;
+}
+
+aside h3 {
+  color: #baffd0;
+  margin-bottom: 15px;
+  font-size: 1.4rem;
+}
+
+aside ul {
+  list-style: none;
+}
+
+aside li {
+  background: rgba(40, 199, 111, 0.15);
+  margin-bottom: 12px;
+  padding: 10px;
+  border-radius: 10px;
+  transition: 0.3s;
+  color: #eafff1;
+}
+
+aside li:hover {
+  background: rgba(129, 251, 184, 0.3);
+  transform: translateX(7px);
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  margin-top: 30px;
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(8px);
+  color: #baffd0;
+  border-top: 3px solid #28c76f;
+  box-shadow: 0 -5px 20px rgba(40, 199, 111, 0.15);
+}
+
+/* Animaciones */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
